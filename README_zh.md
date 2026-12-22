@@ -7,6 +7,10 @@
 实现大致思路是，先使用 Gradle 内置的 "maven-publish" 插件将包发布到 本地仓库，
 然后将本地仓库中的资源打包成 bundle，最后上传到 Maven Central Portal。
 
+| 支持 Gradle 版本 | Java 版本要求 |
+| ----------------- | --------------- |
+| 7.3+              | 17+             |
+
 要使用这个插件，只需要在 `build.gradle` 文件中加入以下内容：
 
 ```groovy
@@ -80,3 +84,5 @@ $ ./gradlew publish publishToMavenCentralPortal
 ```shell
 $ ./gradlew publishToMavenCentralPortal
 ```
+
+使用插件参考这个项目：https://github.com/yananhub/flying-mybatis/blob/main/build.gradle

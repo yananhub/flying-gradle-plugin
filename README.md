@@ -8,6 +8,10 @@ This project is based on Gradle built-in plugin to implement it.
 The general idea is to use Gradle's built-in "maven-publish" plugin to publish the package to the local repository,
 then package the resources in the local repository into a bundle, and finally upload it to the Maven Central Portal.
 
+| Supported Gradle Version | Required Java Version |
+| ------------------------ | --------------------- |
+| 7.3+                     | 17+                   |
+
 To use the plugin, just add the following to the `build.gradle` file:
 
 ```groovy
@@ -83,3 +87,5 @@ Since version 1.3.0, the execution `publishToMavenCentralPortal` task before no 
 ```shell
 $ ./gradlew publishToMavenCentralPortal
 ```
+
+Refer to this project to use the plugin: https://github.com/yananhub/flying-mybatis/blob/main/build.gradle
